@@ -1,4 +1,4 @@
-# CodeSetu - Design Document
+# Codeसेतु - Design Document
 
 ## System Architecture
 
